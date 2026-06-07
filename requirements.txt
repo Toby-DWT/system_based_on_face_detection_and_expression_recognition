@@ -1,0 +1,5 @@
+streamlit~=1.58.0
+opencv-python~=4.13.0.92
+numpy~=2.4.6
+torch~=2.13.0.dev20260603+cu132
+transformers~=5.10.2
